@@ -22,3 +22,8 @@ Ecriture Url il faut le changer dans `/etc/apache2/sites-available/000-default.c
 </IfModule>
 ```
 
+## Generate Sitemap
+```console
+ bin/console presta:sitemaps:dump --base-url=http://sidi-lekhalifa.fr/
+```
+
